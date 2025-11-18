@@ -11,6 +11,10 @@ app.use(express.json());
 const userRoutes = require('./src/api/user.routes');
 app.use('/api/users', userRoutes);
 
+// Profile routes
+const profileRoutes = require('./src/api/profile.routes');
+app.use('/api/profiles', profileRoutes);
+
 // Base route
 app.get('/', (req, res) => {
   res.json({ success: true, message: 'Server is running' });
