@@ -32,7 +32,7 @@ This project is a simple **Node.js + Express + MongoDB (Mongoose)** API.
 ##  Environment Variable (.env)
 
 ```
-MONGO_URI=your_mongo_connection_string
+MONGO_URI=my_mongo_connection_string
 PORT=5000
 ```
 
