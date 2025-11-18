@@ -2,7 +2,7 @@
 
 This project is a simple **Node.js + Express + MongoDB (Mongoose)** API.
 
-## 🚀 What We Did
+##  What I Did
 
 * Set up a basic Node.js project
 * Installed required packages: **express, mongoose, dotenv, nodemon, cors**
